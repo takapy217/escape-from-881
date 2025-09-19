@@ -1,0 +1,550 @@
+{
+  "intro_text": "あなたは新銀河連邦のパトロール隊員。静かな任務のはずが、今日も思わぬ事件に巻き込まれることになる…。",
+  "chapters": {
+    "1": {
+      "image": {"type": "video","file": "1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+      "text": "宇宙パトロール艇で巡回中、未知の惑星からのSOS信号を受信した。信号源は「惑星881」。あなたは調査のため、その惑星へと進路を取った。",
+      "choices": [
+        {
+          "text": "▶次へ",
+          "correct": true,
+          "result": {
+            "result_image": {"type": "video","file": "1-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+            "text": "ワープを抜けるとそこは惑星881。\n地表は濃い霧に覆われ、様子を確認することはできない。",
+            "lp": 0,
+            "next": "2"
+          }
+        }
+      ]
+    },
+    "2": {
+      "image": {"type": "video","file": "2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "慎重に着陸。コンピューターが環境をスキャンし、\n「大気成分：人体に無害。呼吸可能。」と表示された。",
+        "choices": [
+          {
+            "text": "ヘルメットを外して外を探索する",
+            "correct": true,
+            "result": {
+              "result_image": "2-2.png",
+              "text": "霧が深いが危険はなさそうだ。",
+              "lp": 0,
+              "next": "3"
+
+            }
+          }
+        ]
+      },
+      "3": {
+        "image": {"type": "video","file": "3-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "深い霧を進んでゆくと、目の前には美しい森が見えてきた。どうやら美しい惑星のようだ。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image":{"type": "video","file": "4-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "そこには人間に似た親しげな住民たちが立ち並び、笑みを浮かべてあなたを迎え入れた。",
+              "lp": 0,
+              "next": "4"
+            }
+          }
+        ]
+      },
+      "4": {
+        "image": "4-2.png",
+        "text": "彼らは言葉は完全には翻訳できないが、身振りや雰囲気で歓迎の意を示している。",
+        "choices": [
+          {
+            "text": "SOS信号について尋ねる",
+            "correct": true,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "住民「SOS？ それは楽しい歌の名前かもしれませんね」\n的外れな答えしか返ってこない。",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "料理をごちそうになる",
+            "correct": false,
+            "result": {
+              "result_image": "4-3.png",
+              "text": "差し出された料理は見た目は豪華だが、味は妙に薄い。",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "住民の様子を観察する",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "住民は笑顔のまま、表情を変えていないことに気づく。何か不自然だ。",
+              "lp": 0,
+              "next": "5"
+            }
+          }
+        ]
+      },
+      "5": {
+        "image": "4-2.png",
+        "text": "現状を本部に報告しようと通信を試みたが、回線は完全に遮断されていた。\n何らかの妨害電波が発生しているようだ。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image":"4-2.png",
+              "text": "「何かがおかしい…」直感が働く。",
+              "lp": 0,
+              "next": "6"
+
+            }
+          }
+        ]
+      },
+      "6": {
+        "image": "4-2.png",
+        "text": "疑念が残るため改めて調査することにした。",
+        "choices": [
+          {
+            "text": "携帯スキャナーで環境を測定",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "数値は正常だがノイズが混ざっている。",
+              "lp": 0,
+              "next": "6"
+            }
+          },
+          {
+            "text": "住民に再度尋ねる",
+            "correct": false,
+            "result": {
+              "result_image": "4-2.png",
+              "text": "住民「SOS？ それは楽しい歌の名前かもしれませんね」\n先程と同じ的外れな答えしか返ってこない。",
+              "lp": 0,
+              "next": "6"
+            }
+          },
+          {
+            "text": "ヘルメットを装着する",
+            "correct": true,
+            "result": {
+              "result_image":  "6-2.png",
+              "text": "ヘルメット内の情報システムが「未知のガス」を検出。外気吸入を停止し、スーツ内の独立呼吸システムへ強制切り替えられた。",
+              "lp": 0,
+              "next": "7"
+            }
+          }
+        ]
+      },
+      "7": {
+        "image": {"type": "video","file": "7-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "その瞬間、目の前の美しい森と住民の姿はすべて崩れ落ち、\n廃墟と化した不気味な森が姿を現した。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image": "7-2.png",
+              "text": "──そこにあったのは、かつて文明が栄えていた痕跡と、\nその廃墟を覆い尽くすように広がる巨大な食虫植物だった。",
+              "lp": 0,
+              "next": "8"
+
+            }
+          }
+        ]
+      },
+    "8": {
+        "image": {"type": "video","file": "8-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "幻覚に惑わされて訪れた者たち──ヒューマノイドを含む多くの探索者たちが、\n気づかぬうちに生命力を吸い取られ、ただの抜け殻となって散らばっている。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "8-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "あなたは悟った。\nこの惑星の空気に混じる胞子が、人の五感を狂わせ幻覚を見せていたのだ。\n真実の姿を見破った今、この星に長く留まるのは危険だ。逃げよう。\nパトロール艇に戻り、独立呼吸システムの制限時間70分以内に脱出しなければならない。",
+              "lp": 0,
+              "next": "9"
+
+            }
+          }
+        ]
+      },
+
+      "9": {
+        "image": {"type": "video","file": "9-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "頼れるのは、自分の目と足だけ。\n制限時間は残りわずか──。\n宇宙船はこの方角のはず。\nあなたは目の前に広がる迷宮の森を突き進む覚悟を決めた。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image": "FL.png",
+              "text": "指令：70分以内に惑星881から脱出せよ。時間はTimeで表示され、一つの行動に対して時間は減ります。０になったらゲームオーバーだ。",
+              "lp": 0,
+              "next": "10"
+
+            }
+          }
+        ]
+      },
+      "10": {
+        "image": "FL.png",
+        "text": "薄暗い廃墟の森を進む。\n右は倒壊した遺跡と絡み合う根で塞がれており、進めそうにない。",
+        "choices": [
+          {
+            "text": "前に進む",
+            "correct": true,
+            "result": {
+              "result_image": "S.png",
+              "text": "行き止まりだ……仕方なく、先ほどの分岐点へ引き返す。",
+              "lp": -5,
+              "next": "10"
+            }
+          },
+          {
+            "text": "左に進む",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "道は前方へと続いている。あなたは慎重に奥へと足を進めた。",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "休憩する",
+            "correct": false,
+            "result": {
+              "result_image": "FL.png",
+              "text": "休憩している暇はなさそうだ。",
+              "lp": -5,
+              "next": "10"
+
+            }
+          }
+        ]
+      },
+      "11": {
+        "image": {"type": "video","file": "11-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "食虫生物が突如現れ、行く手を塞いだ。あなたの選択は――？",
+        "choices": [
+          {
+            "text": "レーザービームで戦う",
+            "correct": false,
+            "result": {
+              "result_image": "11.png",
+              "text": "全くダメージを与えられないようだ",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "脇をすり抜ける",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "11-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "動きが鈍い隙を突き、戦闘を避けて脇をすり抜けた。",
+              "lp": -5,
+              "next": "12"
+            }
+          },
+          {
+            "text": "隠れる",
+            "correct": false,
+            "result": {
+              "result_image": "11.png",
+              "text": "隠れても立ち去る気配はない。",
+              "lp": -5,
+              "next": "11"
+            }
+          }
+        ]
+      },
+      "12": {
+        "image": "FR.png",
+        "text": "何とかやり過ごすことに成功した。まだ迷宮は続きそうだ。前方と右に進むことができそうだ。",
+        "choices": [
+          {
+            "text": "前に進む",
+            "correct": false,
+            "result": {
+              "result_image": "S.png",
+              "text": "行き止まりだ……仕方なく、先ほどの分岐点へ引き返す。",
+              "lp": -5,
+              "next": "11"
+            }
+          },
+          {
+            "text": "右に進む",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "道は前方へと続いている。あなたは慎重に奥へと足を進めた。",
+              "lp": -5,
+              "next": "13"
+
+
+            }
+          }
+        ]
+      },
+      "13": {
+        "image": {"type": "video","file": "13-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "食虫生物が突如現れ、行く手を塞いだ。あなたの選択は――？",
+        "choices": [
+          {
+            "text": "レーザービームで戦う",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "13-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "攻撃は命中した。その隙に通り抜けられそうだ",
+              "lp": -5,
+              "next": "14"
+            }
+          },
+          {
+            "text": "脇をすり抜ける",
+            "correct": false,
+            "result": {
+              "result_image":{"type": "video","file": "13-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "動きが素早くてすり抜けられない",
+              "lp": -5,
+              "next": "13"
+            }
+          },
+          {
+            "text": "隠れる",
+            "correct": false,
+            "result": {
+              "result_image": {"type": "video","file": "13-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "隠れても立ち去る気配はない。",
+              "lp": -5,
+              "next": "13"
+            }
+          }
+        ]
+      },
+      "14": {
+        "image": "LR.png",
+        "text": "正面は進むことができない。左右は進むことができそうだ。",
+        "choices": [
+          {
+            "text": "右に進む",
+            "correct": false,
+            "result": {
+              "result_image": "14-1.png",
+              "text": "ヒューマノイド用のガスボンベを見つけた。スーツの残量が回復した。だが、ここは行き止まり……。さきほどの分岐点へと戻った。",
+              "lp": 70,
+              "next": "14"
+            }
+          },
+          {
+            "text": "左に進む",
+            "correct": true,
+            "result": {
+              "result_image": "F.png",
+              "text": "ヘルメット内の情報システムがパトロール艇の反応を探知した。\nこの先にあるようだ──。",
+              "lp": -5,
+              "next": "15"
+
+            }
+          }
+        ]
+      },
+      "15": {
+        "image":  {"type": "video","file": "15-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "迷路のような廃墟の森を抜け、ついにパトロール艇の停泊地点へとたどり着いた。\n\n「やっと……帰れる」",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image":  {"type": "video","file": "15-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "そう思った瞬間、地面を揺るがす轟音が響き渡る。\n姿を現したのは、この惑星の主ともいえる超巨大な食虫植物の怪物だった。",
+              "lp": -5,
+              "next": "16"
+            }
+          }
+        ]
+      },
+      "16": {
+        "image": "16.png",
+        "text": "もう逃げられない、戦うしかない。レーザーで狙う場所を決めてください。",
+        "choices": [
+          {
+            "text": "頭部",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "16-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "レーザーが花弁を焼き焦がす。\n怪物は苦しそうに咆哮し、触手を激しく振り回した。\nだが、まだ倒れる気配はない。",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "触手部",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "レーザーは触手を切り裂いた。\n一瞬だけ動きは鈍ったが、すぐに再生してしまう。\n本体にはほとんどダメージを与えられない……。",
+              "lp": -5,
+              "next": "16"
+            }
+          },
+          {
+            "text": "根元部",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "レーザーは厚い外皮に弾かれ、表面を焦がすだけだった。",
+              "lp": -5,
+              "next": "16"
+
+            }
+          }
+        ]
+      },
+      "17": {
+        "image":"16.png",
+        "text": "レーザーで狙う場所を決めてください。",
+        "choices": [
+          {
+            "text": "頭部",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "16-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "再び花弁を撃ち抜く。\n焦げた花弁が崩れ落ち、内部から赤黒い脈動が地面へ走る。\n怪物の足元に脈打つコアが現れた！根元を狙え！",
+              "lp": -5,
+              "next": "18"
+            }
+          },
+          {
+            "text": "触手部",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "レーザーは触手を切り裂いた。\n一瞬だけ動きは鈍ったが、すぐに再生してしまう。\n本体にはほとんどダメージを与えられない……。",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "根元部",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "レーザーは厚い外皮に弾かれ、表面を焦がすだけだった。",
+              "lp": -5,
+              "next": "17"
+
+            }
+          }
+        ]
+      },
+      "18": {
+        "image": "16.png",
+        "text": "レーザーで狙う場所を決めてください。",
+        "choices": [
+          {
+            "text": "頭部",
+            "correct": true,
+            "result": {
+              "result_image": "16.png",
+              "text": "再び花弁を撃ち抜く。\nこれ以上頭部にダメージを与えても変化はなさそうだ。",
+              "lp": -5,
+              "next": "18"
+            }
+          },
+          {
+            "text": "触手部",
+            "correct": false,
+            "result": {
+              "result_image": "16.png",
+              "text": "レーザーは触手を切り裂いた。\n一瞬だけ動きは鈍ったが、すぐに再生してしまう。\n本体にはほとんどダメージを与えられない……。",
+              "lp": -5,
+              "next": "17"
+            }
+          },
+          {
+            "text": "根元部",
+            "correct": true,
+            "result": {
+              "result_image":{"type": "video","file": "18-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "レーザーが根元のコアを貫いた瞬間、怪物は絶叫をあげた。\n赤黒い液体を噴き出し、触手が痙攣しながら崩れ落ちる。\n巨体は焼け朽ち果てた──。",
+              "lp": 0,
+              "next": "19"
+
+            }
+          }
+        ]
+      },
+      "19": {
+        "image": {"type": "video","file": "19-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "──勝った。\nあなたは息を荒げながら、パトロール艇へと駆け寄った。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image":  "19-2.png",
+              "text": "だが次の瞬間、目にしたのは無惨な光景だった。\n戦いの最中に振るわれた触手の一撃で、艇の前方はひしゃげ、\n推進システムも操縦席も破壊されていたのだ。",
+              "lp": 0,
+              "next": "20"
+
+            }
+          }
+        ]
+      },
+      "20": {
+        "image": "19-2.png",
+        "text": "「……これじゃ、帰れない」\n\n勝利の安堵は、一瞬で絶望に塗りつぶされた。\n本部までの通信は届かない。この惑星に取り残されたという事実が重くのしかかる。\n\nそのとき──",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image": "19-2.png",
+              "text": "ヘルメット内の情報システムが唐突に明滅し、警告音とは違う信号を表示した。\n\n「こちら本部！ 応答せよ！\n通信が途絶えたので救援に向かっている。生存者はいるか？」",
+              "lp": 0,
+              "next": "21"
+
+            }
+          }
+        ]
+      },
+      "21": {
+        "image": {"type": "video","file": "21-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "やがて霧を切り裂くように、救援のシャトルが姿を現す。",
+        "choices": [
+          {
+            "text": "▶次へ",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "21-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "あなたは救助隊とともに惑星881を後にした。",
+              "lp": 0,
+              "next": "99"
+            }
+          }
+        ]
+      },
+      "99": {
+        "image": {"type": "video","file": "99.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "今回の報告は直ちに本部へ送られ、\nこの惑星の危険性と対処について、緊急の検討が開始されることとなった。\n\n──こうして「惑星881からの脱出」任務は幕を閉じた。",
+        "button_label_c": "▶終わり",
+        "choices": [],
+        "next": "100"
+      },
+    "100": {
+        "image": "img_gameclear.png",
+        "text": "今回の報告は直ちに本部へ送られ、\nこの惑星の危険性と対処について、緊急の検討が開始されることとなった。\n\n──こうして「惑星881からの脱出」任務は幕を閉じた。",
+        "button_label_c": "▶終わり",
+        "choices": []
+      }
+    }
+  }
+
