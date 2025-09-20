@@ -293,10 +293,10 @@ def main():
         st.markdown(f"⏳ 残り時間: {st.session_state.lp} 分")
         st.markdown("🎉 ゲームクリア！ 任務完了")
         clear_img = ensure_asset(CLEAR_IMAGE)
-        if clear_img.exists():
-            st.image(str(clear_img), use_container_width=True)
-        else:
-            st.balloons()
+        # if clear_img.exists():
+        #     st.image(str(clear_img), use_container_width=True)
+        # else:
+        #     st.balloons()
         if st.button("🔙 タイトルへ戻る"):
             for k in list(st.session_state.keys()):
                 del st.session_state[k]
@@ -377,10 +377,10 @@ def main():
         else:
             st.markdown("🎉 ゲームクリア！ 任務完了")
             clear_img = ensure_asset(CLEAR_IMAGE)
-            if clear_img.exists():
-                st.image(str(clear_img), use_container_width=True)
-            else:
-                st.balloons()
+            # if clear_img.exists():
+            #     st.image(str(clear_img), use_container_width=True)
+            # else:
+            #     st.balloons()
             if st.button("🔙 タイトルへ戻る"):
                 for k in list(st.session_state.keys()):
                     del st.session_state[k]
