@@ -451,7 +451,7 @@
         "choices": [
           {
             "text": "頭部",
-            "correct": true,
+            "correct": false,
             "result": {
               "result_image": "16.png",
               "text": "再び花弁を撃ち抜く。\nこれ以上頭部にダメージを与えても変化はなさそうだ。",
